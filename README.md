@@ -3,6 +3,10 @@
 One week of New York City 311 service requests, used to answer an operations question:
 **where does the wait come from - the volume of complaints, or a handful of slow types?**
 
+![Median days to close, by complaint type.](outputs/median_days_by_type.png)
+
+*Median days to close, by complaint type.*
+
 ## The short answer
 
 Volume is not the problem. A few complaint types carry almost all of the wait.
